@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useState } from 'react';
@@ -19,7 +18,7 @@ export function Navbar() {
             <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-primary-foreground">
               <Newspaper size={24} />
             </div>
-            <span className="font-headline text-2xl font-bold tracking-tight text-primary">Desi News</span>
+            <span className="font-headline text-2xl font-bold tracking-tight text-primary">Kabar Kilat</span>
           </Link>
 
           <div className="hidden flex-1 max-w-md md:flex">
