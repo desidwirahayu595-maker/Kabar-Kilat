@@ -3,7 +3,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Kabar Kilat - Berita Terkini & Akurat',
+  title: 'Desi News - Berita Terkini & Akurat',
   description: 'Portal berita terkini dengan ringkasan cerdas AI.',
 };
 

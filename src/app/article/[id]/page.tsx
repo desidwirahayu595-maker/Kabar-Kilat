@@ -123,7 +123,7 @@ export default function ArticlePage() {
       </article>
       
       <footer className="bg-muted/30 border-t py-8 mt-16 text-center">
-        <p className="text-sm text-muted-foreground">© 2024 Kabar Kilat - Berita Terkini & Akurat</p>
+        <p className="text-sm text-muted-foreground">© 2024 Desi News - Berita Terkini & Akurat</p>
       </footer>
     </div>
   );

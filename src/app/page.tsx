@@ -78,7 +78,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
             <div className="space-y-4">
               <Link href="/" className="flex items-center gap-2">
-                <span className="font-headline text-2xl font-bold text-primary">Kabar Kilat</span>
+                <span className="font-headline text-2xl font-bold text-primary">Desi News</span>
               </Link>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 Menyajikan berita terkini, akurat, dan terpercaya dari seluruh penjuru Indonesia dengan sentuhan teknologi AI.
@@ -118,7 +118,7 @@ export default function Home() {
             </div>
           </div>
           <div className="border-t mt-12 pt-8 text-center text-sm text-muted-foreground">
-            <p>© 2024 Kabar Kilat. Hak Cipta Dilindungi.</p>
+            <p>© 2024 Desi News. Hak Cipta Dilindungi.</p>
           </div>
         </div>
       </footer>
